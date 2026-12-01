@@ -201,8 +201,14 @@ function selectItem(type) {
     return;
   }
 
-  go("garage");
+  screenHistory = screenHistory.filter(
+    (id) => id !== "garage" && id !== "cars" && id !== "players"
+  );
+
+  showScreen("garage");
 }
+  
+  
 
 /* Series selection */
 function chooseSeries(name, locked) {
